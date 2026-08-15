@@ -39,4 +39,9 @@ git status pour  Ré-ajouter normalement git commit -m "Initial commit"  pour le
 - **en vrai j ai pas rencontrer de difficultee mais cetait plutot un notion inconnue  donc jai du faire des recherche sur  l encapsulation et sa m as permit de savoir  qu il consiste a rendre toute les entites privee c est a dire  que l object est visible et accessible qu a l interieure de la classe  j ai aussi apres de nouveaux  notion comme getters et setters
 - getter:lit la valeur d'une propriété privée, sans la modifier,
 - setter ecrit a valeur d'une propriété privée, généralement après avoir vérifié que la nouvelle valeur est valide 
-en  gros ces deux methodes rendre l encapsulation possible** : 
+en  gros ces deux methodes rendre l encapsulation possible** 
+
+
+**17h 20h** : 
+- **Ce qui a été fait  la repositories de produits client et fournisseur  en regardant l ecran des produits et tiers kon peut savegarder un produits un  clients et un fournisseur et de les lister c est sur ca que je me suis baser pour faire mes repotories j ai aussi fait un recherche par id  ** : 
+- **en vrai j ai pas rencontrere de probleme  sur cette partie sama permis aussi de bien comprendre les methode getter et setter et comment les utilisers**
