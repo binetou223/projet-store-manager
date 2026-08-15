@@ -33,3 +33,10 @@ git status pour  Ré-ajouter normalement git commit -m "Initial commit"  pour le
 - - **ce qui a ete fait Singleton Database & Fallback Automatique** : 
 - ** la principale difficulté  cest que j avais pas compris le principe du singleton et le fonctionnement de sqlite  jai passer la plupart du temps a faire des recherche sur comment sqlite fonctionner son utiliter cest par la suite que jai compris que  sqlite est un moteur de base de donner mais contrairement a POSTGRESQL il ne fonctionne pas comme un serveur  mais c'est juste un fichier qui contient toute la base de donner en gros sqlite   cest juste une base de donner de secours que se lance directement si la base de donne principal se plante ou est en  panne.
 - pour le principe de singleton jai compris qu'un Singleton garantit qu'une classe ne peut avoir qu'un seul objet créé, dans toute l'application, peu importe combien de fois on le demande cest a dire il evite de creer dautre connexion pour rien et evite que  certain partie du projet utilises des connexion differentes** 
+## ☀️ [Samedi - Phase 2] : POO, Repositories & Ventes POS
+- **14h 17h** : 
+- **Ce qui a été fait  est j ai fait des recherche sur la creation des entity avec l encapsulation ** : 
+- **en vrai j ai pas rencontrer de difficultee mais cetait plutot un notion inconnue  donc jai du faire des recherche sur  l encapsulation et sa m as permit de savoir  qu il consiste a rendre toute les entites privee c est a dire  que l object est visible et accessible qu a l interieure de la classe  j ai aussi apres de nouveaux  notion comme getters et setters
+- getter:lit la valeur d'une propriété privée, sans la modifier,
+- setter ecrit a valeur d'une propriété privée, généralement après avoir vérifié que la nouvelle valeur est valide 
+en  gros ces deux methodes rendre l encapsulation possible** : 
