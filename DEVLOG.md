@@ -26,4 +26,10 @@ pour le diagramme de classe j ai pas eut de probleme ** :
 
 
 j avait fait un 1commit A 23H mais lors de mon deusieme commit je me suis rendu compte que le dossier docs ne s ouvrait pas sur github et aussi que le second commit ne passer pas jai creer un nouveau repositorie jai fait des recherche pourkoi sa marcher pas et jai trouver qu en realiter le dossier /docs/ contener  lui-même un dépôt Git raison pour laquel sa passer pas jai taper cette commande  rm -rf docs/.git pour supprimer le git interne au dossier docs ensuite git rm -r --cached docs pour Retirer l'entrée d'index actuelle ensuite  git add docs
-git status pour  Ré-ajouter normalement git commit -m "Initial commit"  Puis commit normalement 
+git status pour  Ré-ajouter normalement git commit -m "Initial commit"  pour le  commit normalement 
+
+### 🌃 [Vendredi - Phase 1] : Conception & BDD Fallback
+- **1H a samedi 12H** : 
+- - **ce qui a ete fait Singleton Database & Fallback Automatique** : 
+- ** la principale difficulté  cest que j avais pas compris le principe du singleton et le fonctionnement de sqlite  jai passer la plupart du temps a faire des recherche sur comment sqlite fonctionner son utiliter cest par la suite que jai compris que  sqlite est un moteur de base de donner mais contrairement a POSTGRESQL il ne fonctionne pas comme un serveur  mais c'est juste un fichier qui contient toute la base de donner en gros sqlite   cest juste une base de donner de secours que se lance directement si la base de donne principal se plante ou est en  panne.
+- pour le principe de singleton jai compris qu'un Singleton garantit qu'une classe ne peut avoir qu'un seul objet créé, dans toute l'application, peu importe combien de fois on le demande cest a dire il evite de creer dautre connexion pour rien et evite que  certain partie du projet utilises des connexion differentes** 
