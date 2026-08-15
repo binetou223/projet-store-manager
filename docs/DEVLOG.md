@@ -23,3 +23,7 @@ pour le diagramme de classe j ai pas eut de probleme ** :
 - - **J'ai  creer une base de donne que j'ai appeler storemanager en suite j'ai creer un fichier shema.sql par la suite j'ai creer les  tables avec les cles etrangéres et les contrainte check  apres jai fait des recherches sur sqlite  jai installer extension sur mon VS Code apres jai creer les fichiers ** : 
 - 
 - ** la principale difficulté  a été rencontrée lors des recherche sur sqlite j'ai toujours pas bien compris mais je vais me documenter  faire des recherche pour mieux comprendre afin de bien  pouvoir faire la suite du projet inshallah** : 
+
+
+j avait fait un 1commit A 23H mais lors de mon deusieme commit je me suis rendu compte que le dossier docs ne s ouvrait pas sur github et aussi que le second commit ne passer pas jai creer un nouveau repositorie jai fait des recherche pourkoi sa marcher pas et jai trouver qu en realiter le dossier /docs/ contener  lui-même un dépôt Git raison pour laquel sa passer pas jai taper cette commande  rm -rf docs/.git pour supprimer le git interne au dossier docs ensuite git rm -r --cached docs pour Retirer l'entrée d'index actuelle ensuite  git add docs
+git status pour  Ré-ajouter normalement git commit -m "Initial commit"  Puis commit normalement 
