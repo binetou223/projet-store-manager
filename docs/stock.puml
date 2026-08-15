@@ -1,0 +1,52 @@
+@startuml  diagramme_charger_vente
+left to right direction
+actor "charger_stock" as CS
+actor "Administrateur" as AD
+
+rectangle "gestion stock"{
+    usecase "Afficher Statistique" as ST
+    usecase "Se Connecter" as CON
+    usecase "lister produit" as LS
+    usecase "enregistrer client" as EC
+    usecase "enregistrer produit" as EP
+    usecase "enregistrer Fournisseur" as EF
+    usecase "lister APPRO" as LA
+    usecase "lister client" as LCL
+    usecase "lister fournisseur" as LF
+    usecase "lister  Article" as LAT
+    usecase "Receptionner  APPO" as RA
+
+}
+
+CS ->LA
+CS ->LCL
+CS ->LAT
+CS ->EC
+CS ->EP
+CS ->EF
+CS ->ST
+CS ->LF
+AD ->CS
+
+LA ..> CON: <<include>>
+LCL ..> CON: <<include>>
+LAT ..> CON: <<include>>
+EC ..> CON: <<include>>
+EP ..> CON: <<include>>
+EF ..> CON: <<include>>
+ST ..> CON: <<include>>
+LF ..> CON: <<include>>
+
+LA <.. LS: <<extend>>
+LA <.. RA: <<extend>>
+
+
+
+
+
+
+
+
+
+
+@enduml

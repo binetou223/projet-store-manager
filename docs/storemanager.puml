@@ -1,0 +1,81 @@
+@startuml  diagramme_charger_vente
+left to right direction
+actor "Administrateur" as AD
+
+rectangle "gestion produit"{
+    usecase "Afficher Statistique" as ST
+    usecase "Se Connecter" as CON
+    usecase "Lister vente" as LV
+    usecase "lister produit" as LS
+    usecase "lister DETTE" as LD
+    usecase "paiement DETTE" as PD
+    usecase "rembourser DETTE" as RD
+    usecase "enregistrer client" as EC
+    usecase "enregistrer produit" as EP
+    usecase "enregistrer Fournisseur" as EF
+    usecase "selectionner client" as SC
+    usecase "Ajouter articles dans vente" as AV
+    usecase "enregistrer vente" as EV
+    usecase "selectionner Reglement" as SR
+    usecase "enregistrer APPRO" as EA
+    usecase "lister APPRO" as LA
+    usecase "solde fournisseur" as Sol
+    usecase "lister client" as LCL
+    usecase "lister fournisseur" as LF
+    usecase "lister  Article" as LAT
+    usecase "Receptionner  APPO" as RA
+
+
+
+
+
+
+}
+AD->EC
+AD->EF
+AD->EP
+AD->ST
+AD->LV
+AD->LD
+AD->EV
+AD->EA
+AD->LA
+AD->Sol
+AD->LCL
+AD->LF
+AD->LAT
+
+
+
+
+
+LD ..> CON: <<include>>
+ST ..> CON: <<include>>
+LV ..> CON: <<include>>
+EV ..> CON: <<include>>
+EF ..> CON: <<include>>
+EP ..> CON: <<include>>
+EC ..> CON: <<include>>
+LA ..> CON: <<include>>
+Sol ..> CON: <<include>>
+LCL ..> CON: <<include>>
+LF ..> CON: <<include>>
+LAT ..> CON: <<include>>
+LA <.. LS: <<extend>>
+LA <.. RA: <<extend>>
+LD <.. LS : <<extend>>
+LD <.. RD : <<extend>>
+LD <.. PD : <<extend>>
+EV ..> SC : <<include>>
+EV ..> AV : <<include>>
+EV ..> SR : <<include>>
+
+
+
+
+
+
+
+
+
+@enduml

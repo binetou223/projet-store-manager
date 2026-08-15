@@ -1,0 +1,44 @@
+@startuml  diagramme_charger_vente
+left to right direction
+actor "INVENTAIRE" as INV
+actor "Administrateur" as AD
+
+rectangle "gestion inventaite"{
+    usecase "Afficher Statistique" as ST
+    usecase "Se Connecter" as CON
+    usecase "enregistrer client" as EC
+    usecase "enregistrer produit" as EP
+    usecase "enregistrer Fournisseur" as EF
+    usecase "lister client" as LCL
+    usecase "lister fournisseur" as LF
+    usecase "lister  Article" as LAT
+
+}
+
+INV ->LCL
+INV ->LAT
+INV ->EC
+INV ->EP
+INV ->EF
+INV ->ST
+INV ->LF
+AD ->INV
+
+LCL ..> CON: <<include>>
+LAT ..> CON: <<include>>
+EC ..> CON: <<include>>
+EP ..> CON: <<include>>
+EF ..> CON: <<include>>
+ST ..> CON: <<include>>
+LF ..> CON: <<include>>
+
+
+
+
+
+
+
+
+
+
+@enduml

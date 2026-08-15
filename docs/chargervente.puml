@@ -1,0 +1,44 @@
+@startuml  diagramme_charger_vente
+left to right direction
+actor "charger_vente" as CV
+actor "Administrateur" as AD
+
+
+rectangle "gestion vente"{
+    usecase "Afficher Statistique" as ST
+    usecase "Se Connecter" as CON
+    usecase "Lister vente" as LV
+    usecase "lister produit" as Lp
+    usecase "selectionner client" as SC
+    usecase "Ajouter articles dans vente" as AV
+    usecase "enregistrer vente" as EV
+    usecase "selectionner Reglement" as SR 
+    usecase "lister DETTE" as LD
+    usecase "paiement DETTE" as PD
+    usecase "rembourser DETTE" as RD
+
+
+
+
+
+}
+
+CV->ST
+CV->EV
+CV->LV
+CV->LD
+AD ->CV
+EV ..> CON: <<include>>
+ST ..> CON: <<include>>
+LV ..> CON: <<include>>
+EV <.. SC: <<extend>>
+EV <.. AV: <<extend>>
+EV <.. SR: <<extend>>
+LV <.. Lp: <<extend>>
+LD ..> CON: <<include>>
+LD <.. PD: <<extend>>
+LD <.. RD: <<extend>>
+LD <.. Lp: <<extend>>
+
+
+@enduml
