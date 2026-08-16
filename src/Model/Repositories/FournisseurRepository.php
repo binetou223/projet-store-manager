@@ -1,7 +1,7 @@
 <?php
 require_once dirname(dirname(__DIR__)) . "/core/Database.php";
 require_once dirname(dirname(__DIR__))."/Model/Entity/Fournisseur.php";
-class ClientRepository
+class FournisseurRepository
 {
    public static function getFournisseurById(int $id): ?Fournisseur
     {

@@ -14,11 +14,11 @@ class LigneCommande
     private ?int $id;
     private int $quantite;
     private float $prixUnitaire;
-    private Commande $idCommande;
+    private ?Commande $idCommande;
     private Produit $idProduit;
 
 
-    public function __construct(int $quantite, Commande $idCommande, Produit $idProduit, ?int $id = null)
+    public function __construct(int $quantite, ?Commande $idCommande , Produit $idProduit, ?int $id = null)
     {
         $this->id = $id;
         $this->setQuantite($quantite);

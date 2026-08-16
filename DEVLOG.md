@@ -47,5 +47,6 @@ en  gros ces deux methodes rendre l encapsulation possible**
 - **en vrai j ai pas rencontrere de probleme  sur cette partie sama permis aussi de bien comprendre les methode getter et setter et comment les utilisers**
 
 **23h a dimanche 17h** : 
-- **Ce qui a été fait  Service Métier Vente POS & Transaction SQL  ** : 
+- **Ce qui a été fait  Service Métier Vente POS & Transaction SQL   jai d'abord commencer par creer la class SessionManager et y mettre les fonction qui va avec ensuite je suis aller dans vente service pour creer la fonction qui me permet de gerer le panier  ** :
+   
 - ** le principal probleme que j ai rencontrer au debut c est que javais pas compris la Programmation Orienté Objet du coup javais un probleme pour avancer ensuite j ai realiser aussi que j avais pas compris la relation de composition(Transaction SQL) j ai du faire un pause sur le projet et aller apprendre La programmation Orienté Objet c est la raison pour laquelle j avancer pas sur le projet **
