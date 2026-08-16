@@ -45,3 +45,7 @@ en  gros ces deux methodes rendre l encapsulation possible**
 **17h 20h** : 
 - **Ce qui a été fait  la repositories de produits client et fournisseur  en regardant l ecran des produits et tiers kon peut savegarder un produits un  clients et un fournisseur et de les lister c est sur ca que je me suis baser pour faire mes repotories j ai aussi fait un recherche par id  ** : 
 - **en vrai j ai pas rencontrere de probleme  sur cette partie sama permis aussi de bien comprendre les methode getter et setter et comment les utilisers**
+
+**23h a dimanche 17h** : 
+- **Ce qui a été fait  Service Métier Vente POS & Transaction SQL  ** : 
+- ** le principal probleme que j ai rencontrer au debut c est que javais pas compris la Programmation Orienté Objet du coup javais un probleme pour avancer ensuite j ai realiser aussi que j avais pas compris la relation de composition(Transaction SQL) j ai du faire un pause sur le projet et aller apprendre La programmation Orienté Objet c est la raison pour laquelle j avancer pas sur le projet **
