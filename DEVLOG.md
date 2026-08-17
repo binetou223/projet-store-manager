@@ -49,4 +49,7 @@ en  gros ces deux methodes rendre l encapsulation possible**
 **23h a dimanche 17h** : 
 - **Ce qui a été fait  Service Métier Vente POS & Transaction SQL   jai d'abord commencer par creer la class SessionManager et y mettre les fonction qui va avec ensuite je suis aller dans vente service pour creer la fonction qui me permet de gerer le panier  ** :
    
-- ** le principal probleme que j ai rencontrer au debut c est que javais pas compris la Programmation Orienté Objet du coup javais un probleme pour avancer ensuite j ai realiser aussi que j avais pas compris la relation de composition(Transaction SQL) j ai du faire un pause sur le projet et aller apprendre La programmation Orienté Objet c est la raison pour laquelle j avancer pas sur le projet **
+- ** le principal probleme que j ai rencontrer au debut c est que javais pas compris la Programmation Orienté Objet du coup javais un probleme pour avancer ensuite j ai realiser aussi que j avais pas compris la relation de composition(Transaction SQL) j ai du faire un pause sur le projet et aller apprendre La programmation Orienté Objet c est la raison pour laquelle j avancer pas sur le projet
+- 
+- 23h
+- depuis je suis entrain de  d apprendre la POO les bases et ensuite j essaye d appliquer ce jai compris par rapport au mini  projet kon fesait en classe c est raison pour laquelle j ai mis en pause le projet pour bien comprendre les base  durant la nuit je ferais de mon maximum pour avancer sur le projet inshallah **
