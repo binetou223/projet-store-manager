@@ -20,35 +20,55 @@ class Paiement
     private string $date;
     private float $montant;
     private string $modePaiement;
-    private Dette $idDette;
+    private Dette $Dette;
 
     public function __construct(
-        Dette $dette, 
-        float $montant, 
-        string $modePaiement, 
-        ?string $date = null, 
+        Dette $dette,
+        float $montant,
+        string $modePaiement,
+        ?string $date = null,
         ?int $id = null
     ) {
         $this->id = $id;
-        $this->idDette = $dette;
+        $this->Dette = $dette;
         $this->setMontant($montant);
         $this->setModePaiement($modePaiement);
         $this->date = $date ?? date('Y-m-d H:i:s');
     }
 
-    // --- GETTERS & SETTERS (ENCAPSULATION) ---
 
-    public function getId(): ?int { return $this->id; }
-    public function setId(int $id): void { $this->id = $id; }
+    public function getId(): ?int
+    {
+        return $this->id;
+    }
+    public function setId(int $id): void
+    {
+        $this->id = $id;
+    }
 
-    public function getDate(): string { return $this->date; }
-    public function setDate(string $date): void { $this->date = $date; }
+    public function getDate(): string
+    {
+        return $this->date;
+    }
+    public function setDate(string $date): void
+    {
+        $this->date = $date;
+    }
 
-    public function getDette(): Dette { return $this->idDette; }
-    public function setDette(Dette $dette): void { $this->idDette = $dette; }
+    public function getDette(): Dette
+    {
+        return $this->Dette;
+    }
+    public function setDette(Dette $dette): void
+    {
+        $this->Dette = $dette;
+    }
 
-    public function getMontant(): float { return $this->montant; }
-    
+    public function getMontant(): float
+    {
+        return $this->montant;
+    }
+
     public function setMontant(float $montant): void
     {
         if ($montant <= 0) {
@@ -57,13 +77,16 @@ class Paiement
         $this->montant = $montant;
     }
 
-    public function getModePaiement(): string { return $this->modePaiement; }
-    
+    public function getModePaiement(): string
+    {
+        return $this->modePaiement;
+    }
+
     public function setModePaiement(string $modePaiement): void
     {
         $mode_maj = strtoupper($modePaiement);
         $modesValides = ['ESPECES', 'CHEQUE', 'VIREMENT'];
-        
+
         if (!in_array($mode_maj, $modesValides)) {
             throw new Exception("Mode de paiement non valide. Valeurs autorisées : " . implode(', ', $modesValides));
         }

@@ -14,21 +14,20 @@ class LigneCommande
     private ?int $id;
     private int $quantite;
     private float $prixUnitaire;
-    private ?Commande $idCommande;
-    private Produit $idProduit;
+    private ?Commande $Commande;
+    private Produit $Produit;
 
 
-    public function __construct(int $quantite, ?Commande $idCommande , Produit $idProduit, ?int $id = null)
+    public function __construct(int $quantite, ?Commande $Commande , Produit $Produit, ?int $id = null)
     {
         $this->id = $id;
         $this->setQuantite($quantite);
-        $this->idCommande = $idCommande;
-        $this->idProduit = $idProduit;
+        $this->Commande = $Commande;
+        $this->Produit = $Produit;
         
-        $this->prixUnitaire = $idProduit->getPrixVente();
+        $this->prixUnitaire = $Produit->getPrixVente();
     }
 
-    // --- GETTERS & SETTERS (ENCAPSULATION) ---
 
     public function getId(): ?int
     {
@@ -69,21 +68,21 @@ class LigneCommande
 
     public function getCommande(): Commande
     {
-        return $this->idCommande;
+        return $this->Commande;
     }
 
     public function setCommande(Commande $commande): void
     {
-        $this->idCommande = $commande;
+        $this->Commande = $commande;
     }
 
     public function getProduit(): Produit
     {
-        return $this->idProduit;
+        return $this->Produit;
     }
 
     public function setProduit(Produit $produit): void
     {
-        $this->idProduit = $produit;
+        $this->Produit = $produit;
     }
 }

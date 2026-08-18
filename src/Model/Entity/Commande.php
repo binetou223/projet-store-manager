@@ -23,16 +23,16 @@ require_once __DIR__ . "/Utilisateur.php";
 class Commande
 {
     private ?int $id = null;
-    private Client $idClient;
-    private Utilisateur $idUtilisateur;
+    private Client $Client;
+    private Utilisateur $Utilisateur;
     private string $date_creation;
     private float $montant_total;
     private float $montant_verse;
     private string $mode_reglement;
 
     public function __construct(
-        Client $idClient, 
-        Utilisateur $idUtilisateur, 
+        Client $Client, 
+        Utilisateur $Utilisateur, 
         float $montant_total, 
         float $montant_verse, 
         string $mode_reglement,
@@ -40,8 +40,8 @@ class Commande
         ?int $id = null
     ) {
         $this->id = $id;
-        $this->idClient = $idClient;
-        $this->idUtilisateur = $idUtilisateur;
+        $this->Client = $Client;
+        $this->Utilisateur = $Utilisateur;
         $this->montant_total = $montant_total;
         $this->montant_verse = $montant_verse;
         $this->setModeReglement($mode_reglement);
@@ -61,22 +61,22 @@ class Commande
 
     public function getClient(): Client 
     {
-        return $this->idClient;
+        return $this->Client;
     }
 
     public function setClient(Client $client): void 
     {
-        $this->idClient = $client;
+        $this->Client = $client;
     }
 
     public function getUtilisateur(): Utilisateur 
     {
-        return $this->idUtilisateur;
+        return $this->Utilisateur;
     }
 
     public function setUtilisateur(Utilisateur $utilisateur): void 
     {
-        $this->idUtilisateur = $utilisateur;
+        $this->Utilisateur = $utilisateur;
     }
 
     public function getDateCreation(): string 

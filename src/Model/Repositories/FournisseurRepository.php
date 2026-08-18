@@ -3,7 +3,7 @@ require_once dirname(dirname(__DIR__)) . "/core/Database.php";
 require_once dirname(dirname(__DIR__))."/Model/Entity/Fournisseur.php";
 class FournisseurRepository
 {
-   public static function getFournisseurById(int $id): ?Fournisseur
+   public  function getFournisseurById(int $id): ?Fournisseur
     {
         $sql = "SELECT *FROM Fournisseur WHERE id=:id";
         $db = Database::select($sql, ["id" => $id]);

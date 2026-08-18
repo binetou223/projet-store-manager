@@ -19,23 +19,23 @@ require_once __DIR__ . "/Client.php";
 class Dette
 {
     private ?int $id = null;
-    private Commande $idCommande;
-    private Client $idClient;
+    private Commande $Commande;
+    private Client $Client;
     private string $dateCreation;
     private float $montantInitial;
     private string $statut;
 
     public function __construct(
-        Commande $idCommande,
-        Client $idClient,
+        Commande $Commande,
+        Client $Client,
         float $montantInitial,
         string $statut = 'OUVERTE', // Adapté à la valeur par défaut SQL
         ?string $dateCreation = null,
         ?int $id = null
     ) {
         $this->id = $id;
-        $this->idCommande = $idCommande;
-        $this->idClient = $idClient;
+        $this->Commande = $Commande;
+        $this->Client = $Client;
         $this->montantInitial = $montantInitial;
         $this->setStatut($statut);
         $this->dateCreation = $dateCreation ?? date('Y-m-d');
@@ -52,20 +52,20 @@ class Dette
 
     public function getCommande(): Commande
     {
-        return $this->idCommande;
+        return $this->Commande;
     }
     public function setCommande(Commande $commande): void
     {
-        $this->idCommande = $commande;
+        $this->Commande = $commande;
     }
 
     public function getClient(): Client
     {
-        return $this->idClient;
+        return $this->Client;
     }
     public function setClient(Client $client): void
     {
-        $this->idClient = $client;
+        $this->Client = $client;
     }
 
     public function getDateCreation(): string
